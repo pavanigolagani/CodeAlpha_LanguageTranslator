@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f4f8;
+    padding: 30px;
+}
+
+h1 {
+    color: #234e70;
+}
+
+textarea {
+    width: 80%;
+    height: 120px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+select, button {
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#outputText {
+    font-size: 18px;
+    color: #234e70;
+}
